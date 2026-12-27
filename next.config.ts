@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: "assets.coingecko.com" }],
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
